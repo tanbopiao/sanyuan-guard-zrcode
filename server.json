@@ -11,6 +11,11 @@
       "registryType": "pypi",
       "identifier": "sanyuan-guard-zrcode",
       "version": "0.1.0",
+      "transport": {
+        "type": "stdio",
+        "command": "python",
+        "args": ["-m", "sanyuan_guard.mcp_server"]
+      },
       "environmentVariables": [
         {
           "description": "Subject identity bound to this guard instance",
@@ -24,10 +29,5 @@
   "repository": {
     "source": "github",
     "url": "https://github.com/tanbopiao/sanyuan-guard-zrcode"
-  },
-  "transport": {
-    "type": "stdio",
-    "command": "python",
-    "args": ["-m", "sanyuan_guard.mcp_server"]
   }
 }
