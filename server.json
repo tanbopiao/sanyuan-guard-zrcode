@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/sanyuan-guard-zrcode",
+  "displayName": "Sanyuan Guard",
+  "description": "Trilayer cognitive stability guard for AI agents: defense, lock, purification.",
+  "version": "0.1.0",
+  "registryType": "pypi",
+  "identifier": "sanyuan-guard-zrcode",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "sanyuan-guard-zrcode",
+      "version": "0.1.0",
+      "environmentVariables": [
+        {
+          "description": "Subject identity bound to this guard instance",
+          "name": "SANYUAN_SUBJECT",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/tanbopiao/sanyuan-guard-zrcode"
+  },
+  "transport": {
+    "type": "stdio",
+    "command": "python",
+    "args": ["-m", "sanyuan_guard.mcp_server"]
+  }
+}

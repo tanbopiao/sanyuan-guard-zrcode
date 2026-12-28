@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.tanbopiao/sanyuan-guard-zrcode -->
 # sanyuan-guard-zrcode
 
 **三垣 · 认知稳态防护网**（Trilayer Cognitive Stability Guard）——给 AI 智能体的输入净化与状态稳态防护模块。

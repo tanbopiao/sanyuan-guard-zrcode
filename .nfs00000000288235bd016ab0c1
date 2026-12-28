@@ -21,7 +21,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-mcp = ["mcp>=1.0.0"]
+mcp = ["mcp>=1.0,<2"]
 
 [project.scripts]
 sanyuan-guard-mcp = "sanyuan_guard.mcp_server:main"
