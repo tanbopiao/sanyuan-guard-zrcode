@@ -1,0 +1,38 @@
+# sanyuan-guard-zrcode
+
+> 三垣 · 认知稳态防护网：给 AI 智能体的输入净化与状态稳态防护模块。
+
+## 产品货架
+
+- sanyuan_guard（Python 包，纯标准库）：三层输入防护——外层防御（注入/外泄拦截）、中层锁界（重复/急迫中和）、内层净化（敏感行占位）；三态状态机（常态/应激/复位）＋过载熔断；哈希链审计（只记指纹）。
+- MCP stdio 服务（`python -m sanyuan_guard.mcp_server`）：guard_process / guard_state / guard_audit / guard_summary 四工具。
+
+## 安装
+
+```bash
+pip install sanyuan-guard-zrcode          # 核心
+pip install "sanyuan-guard-zrcode[mcp]"   # 含 MCP 服务
+```
+
+## 快速开始
+
+```python
+from sanyuan_guard import SanyuanGuard
+guard = SanyuanGuard(subject="my-agent")
+r = guard.process("任意输入文本")   # verdict: pass|damp|block
+```
+
+## 文档
+
+- 设计底稿（理论→工程映射）：docs/mapping.md
+- Agent 自装手册：docs/agent-setup.md
+- 证据对账：docs/EVIDENCE.md
+- 技能卡：SKILL.md
+
+## 边界
+
+管内容净化与状态稳态；不做网络访问控制，不替代人工审核。检测为启发式。
+
+## License
+
+MIT
