@@ -1,6 +1,8 @@
 <!-- mcp-name: io.github.tanbopiao/sanyuan-guard-zrcode -->
 # sanyuan-guard-zrcode
 
+[![治理工具链](https://img.shields.io/badge/%E6%B2%BB%E7%90%86%E5%B7%A5%E5%85%B7%E9%93%BE-%E5%8D%81%E4%BA%8C%E4%BB%93%E4%B8%BB%E9%93%BE-blue)](https://www.huodouai.com/whitepaper/governance-toolchain-20261230.html)
+
 **三垣 · 认知稳态防护网**（Trilayer Cognitive Stability Guard）——给 AI 智能体的输入净化与状态稳态防护模块。
 
 把「三层稳态防护」的设计思想工程化为一个纯标准库 Python 包：外层防御（纯防御不外放）→ 中层锁界（对内静定、对外化散）→ 内层净化（常态稳态基底），由三态状态机（常态/应激/复位）全自动驱动，过载自动熔断降载，全程哈希链审计（只记指纹不记原文）。
